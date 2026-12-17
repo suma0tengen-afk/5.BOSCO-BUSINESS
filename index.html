@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bosco Business</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Oswald", sans-serif;
+        }
+        nav {
+            background-color: midnightblue;
+            padding: 10px;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: space-around;
+        }
+        a {
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+            padding: 10px;
+            text-decoration: none;
+        }
+        a:hover {
+            color: red;
+            text-shadow: 2px 2px 2px white;
+        }
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 200px;
+            background-image: url("business.jpg");
+            background-position: center;
+        }
+        div#titular {
+            border: 2px solid red;
+            text-align: center;
+        }
+        div#titular h1 {
+            color: orange;
+            text-shadow: 2px 2px 2px black;
+            font-size: 2em;
+        }
+        div#titular h2 {
+            color: white;
+            text-shadow: 2px 2px 2px black;
+            font-size: 2em;
+        }
+        section#quienes-somos {
+            text-align: center;
+            padding: 20px;
+        }
+        .titulo {
+            color: purple;
+            font-size: 0.9em;
+            text-shadow: 2px 2px 2px orange;
+        }
+        #quienes-somos img {
+            border-radius: 50%;
+        }
+        footer {
+            background-color: grey;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        footer p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+   <nav>
+    <a href="#">Quienes somos</a>
+    <a href="#">Consultoria</a>
+    <a href="#">Diseño Web</a>
+    <a href="#">Donde estamos</a>
+    <a href="#">Contacto</a>
+   </nav>
+   <header>
+    <div id="titular">
+        <h1>Bosco Business</h1>
+        <h2>Tu puerta al futuro</h2>
+    </div>
+   </header>
+   <section id="quienes-somos">
+        <h1 class="titulo">
+            Lo dicen nuestros clientes
+        </h1>
+        <img src="chica.jpg" alt="image">
+        <h4>Bosco business es la solución para mi empresa</h4>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ad pariatur quibusdam eius ipsum nostrum, omnis ducimus mollitia aperiam blanditiis, natus quod voluptatem! Minus repellat vitae provident cum expedita illo beatae Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tenetur accusantium perspiciatis veritatis nulla nostrum suscipit, non eos necessitatibus ab temporibus, quae eligendi! Unde quos corporis expedita, voluptates perspiciatis aliquam ducimus Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ex quod porro, consequatur repudiandae similique suscipit quibusdam. Sit ullam repellendus ex maiores, consectetur quis non explicabo mollitia deserunt fugit? Soluta, eveniet.</p>
+   </section>
+   <footer>
+    <p>
+        &copy;2020 Bosco Design. S.L
+    </p>
+   </footer>
+</body>
+</html>
